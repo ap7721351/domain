@@ -115,6 +115,14 @@
             font-size: 19px;
         }
 
+        .topic h2 {
+            grid-column: 1 / -1;
+            margin: 0;
+            color: #4f46e5;
+            font-size: 19px;
+            white-space: nowrap;
+        }
+
         .topic p {
             grid-column: 1 / -1;
             margin-top: 12px;
@@ -130,16 +138,22 @@
             text-align: center;
         }
 
-        .back-link {
-            display: inline-block;
-            margin-top: 28px;
-            color: #4f46e5;
+        .back-link,
+        .next-link {
+            display: block;
+            width: fit-content;
+            margin-top: 14px;
+            padding: 10px 18px;
+            border-radius: 6px;
+            background: #4f46e5;
+            color: white;
             font-weight: bold;
             text-decoration: none;
         }
 
-        .back-link:hover {
-            text-decoration: underline;
+        .back-link:hover,
+        .next-link:hover {
+            background: #3730a3;
         }
 
         footer {
@@ -189,9 +203,10 @@
     <main>
         <h2 class="section-title">Rangkuman Input dan Output</h2>
     <article class="topic">
-        <p><h2>Unduh Dokumen</h2></p>
+        <h2>Unduh Dokumen</h2>
    <p><a href="input output.docx" download>Klik di sini untuk mengunduh file Word</a></p>
 </article>
+    
 
   <a class="back-link" href="index.html#tugas">&larr; Kembali ke daftar tugas</a>
     </main>

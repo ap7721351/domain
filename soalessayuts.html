@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rangkuman materi pertemuan pertama tentang domain, hosting, dan website.">
+    <title>Tugas 1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        .hero {
+            display: grid;
+            min-height: 270px;
+            place-items: center;
+            padding: 40px 24px;
+            background: linear-gradient(135deg, #4f46e5, #7c3aed, #9333ea);
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 760px;
+        }
+
+        .eyebrow {
+            margin-bottom: 12px;
+            color: #ddd6fe;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            margin-bottom: 12px;
+            font-size: 36px;
+            line-height: 1.15;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        main {
+            width: min(100% - 40px, 960px);
+            margin: 0 auto;
+            padding: 58px 0 72px;
+        }
+
+        .overview {
+            margin-bottom: 28px;
+            padding: 28px 32px;
+            border-left: 5px solid #4f46e5;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .overview h2,
+        .section-title {
+            margin-bottom: 12px;
+            color: #4f46e5;
+            font-size: 25px;
+            line-height: 1.3;
+        }
+
+        .overview p,
+        .topic p {
+            color: #555;
+        }
+
+        .topics {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin: 28px 0;
+        }
+
+        .topic {
+            display: grid;
+            grid-template-columns: 36px minmax(0, 1fr);
+            align-items: center;
+            column-gap: 12px;
+            padding: 24px;
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+        }
+
+        .topic-number {
+            display: inline-grid;
+            width: 36px;
+            height: 36px;
+            place-items: center;
+            border-radius: 50%;
+            background: #eef2ff;
+            color: #4f46e5;
+            font-weight: bold;
+        }
+
+        .topic h3 {
+            margin: 0;
+            color: #4f46e5;
+            font-size: 19px;
+        }
+
+        .topic p {
+            grid-column: 1 / -1;
+            margin-top: 12px;
+        }
+
+        .flow {
+            margin-top: 18px;
+            padding: 22px 26px;
+            border-radius: 10px;
+            background: #eef2ff;
+            color: #3730a3;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .back-link,
+        .next-link {
+          display: block;
+          width: fit-content;
+          margin-top: 14px;
+          padding: 10px 18px;
+          border-radius: 6px;
+          background: #4f46e5;
+          color: white;
+          font-weight: bold;
+          text-decoration: none;
+        }
+
+        .back-link:hover,
+        .next-link:hover {
+          background: #3730a3;
+        }
+
+        footer {
+            padding: 24px;
+            background: #1e1b4b;
+            color: white;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            .hero {
+                min-height: 220px;
+                padding: 32px 20px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            main {
+                width: min(100% - 32px, 960px);
+                padding: 40px 0 54px;
+            }
+
+            .topics {
+                grid-template-columns: 1fr;
+            }
+
+            .overview {
+                padding: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">Tugas 4 · Mata Kuliah TTI</p>
+            <h1>Rangkuman Materi 4</h1>
+        </div>
+    </header>
+    <main>
+        <h2 class="section-title">Jawaban</h2>
+        <div class="topics">
+
+<article class="topic">
+  <span class="topic-number">01</span>
+  <h3>Scanner</h3>
+  <p>Perangkat keras masukan untuk memindai dokumen fisik menjadi data digital.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">02</span>
+  <h3>Monitor</h3>
+  <p>Perangkat keluaran untuk menampilkan informasi visual atau gambar dari komputer.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">03</span>
+  <h3>Modem</h3>
+  <p>Perangkat komunikasi untuk mengubah sinyal digital menjadi analog dan sebaliknya.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">04</span>
+  <h3>Flashdisk</h3>
+  <p>Media penyimpanan data eksternal portabel berbasis memori flash dengan koneksi USB.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">05</span>
+  <h3>Data Projector</h3>
+  <p>Perangkat keluaran untuk memproyeksikan tampilan layar komputer ke bidang yang lebih besar.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">06</span>
+  <h3>Touch Pad</h3>
+  <p>Perangkat penunjuk pada laptop untuk menggerakkan kursor dengan sentuhan jari.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">07</span>
+  <h3>Scanner</h3>
+  <p>Perangkat keras masukan untuk memindai dokumen fisik menjadi data digital.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">08</span>
+  <h3>Bar Code reader</h3>
+  <p>Perangkat pemindai optik untuk membaca kode garis-garis (barcode) pada produk.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">09</span>
+  <h3>Tape</h3>
+  <p>Media penyimpanan data berbentuk pita magnetik untuk pencadangan berkapasitas besar.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">10</span>
+  <h3>Modem</h3>
+  <p>Perangkat komunikasi untuk mengubah sinyal digital menjadi analog dan sebaliknya.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">11</span>
+  <h3>Data Projector</h3>
+  <p>Perangkat keluaran untuk memproyeksikan tampilan layar komputer ke bidang yang lebih besar.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">12</span>
+  <h3>Sound Card</h3>
+  <p>Perangkat keras yang memproses input dan output audio pada komputer.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">13</span>
+  <h3>Personal Digital Assistant</h3>
+  <p>Komputer genggam purwarupa untuk pengatur jadwal, catatan, dan kontak masa lalu.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">14</span>
+  <h3>Personal Data Assistant</h3>
+  <p>Istilah lain yang merujuk pada perangkat atau aplikasi pengatur data pribadi (sering disamakan dengan PDA).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">15</span>
+  <h3>Person Digital Assistant</h3>
+  <p>Penulisan variasi/varian istilah dari Personal Digital Assistant.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">16</span>
+  <h3>Program Digital Assistant</h3>
+  <p>Istilah alternatif atau variasi penamaan untuk asisten digital berbasis program/software.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">17</span>
+  <h3>Programmer</h3>
+  <p>Seseorang yang menulis, menguji, dan memelihara kode program komputer.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">18</span>
+  <h3>Hacker</h3>
+  <p>Seseorang dengan keahlian komputer mendalam yang memahami atau menguji sistem keamanan (bisa etis maupun merusak).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">19</span>
+  <h3>Cracker</h3>
+  <p>Seseorang yang membobol sistem keamanan atau software dengan niat jahat/ilegal.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">20</span>
+  <h3>Central Processing Unit</h3>
+  <p>Otak utama komputer yang mengeksekusi instruksi perangkat lunak dan keras.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">21</span>
+  <h3>Communication Processing Unit</h3>
+  <p>Unit pemrosesan yang khusus menangani komunikasi data atau jaringan dalam arsitektur komputer tertentu.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">22</span>
+  <h3>Complication Processing Unit</h3>
+  <p>Istilah yang tidak umum dalam standar komputer (kemungkinan salah eja/plesetan dari komunikasi/kompleks).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">23</span>
+  <h3>Central Production Unit</h3>
+  <p>Istilah non-standar di bidang komputer (umumnya dikenal sebagai Central Processing Unit).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">24</span>
+  <h3>E-mail</h3>
+  <p>Layanan berkirim pesan elektronik melalui jaringan internet.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">25</span>
+  <h3>Hacking</h3>
+  <p>Aktivitas mengeksplorasi atau menerobos sistem keamanan komputer.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">26</span>
+  <h3>Cracking</h3>
+  <p>Tindakan ilegal membobol sistem komputer atau perangkat lunak.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">27</span>
+  <h3>Netiquette</h3>
+  <p>Tata krama dan etika sopan santun saat berinteraksi di dunia maya.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">28</span>
+  <h3>Zeta Byte (ZB)</h3>
+  <p>Satuan kapasitas data yang sangat besar, setara dengan 1 sextillion byte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">29</span>
+  <h3>Mega Byte (MB)</h3>
+  <p>Satuan kapasitas data setara dengan 1.024 Kilobyte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">30</span>
+  <h3>Giga Byte (GB)</h3>
+  <p>Satuan kapasitas data setara dengan 1.024 Megabyte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">31</span>
+  <h3>Tera Byte (TB)</h3>
+  <p>Satuan kapasitas data setara dengan 1.024 Gigabyte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">32</span>
+  <h3>Bit</h3>
+  <p>Unit data terkecil dalam komputer yang bernilai 0 atau 1.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">33</span>
+  <h3>Byte</h3>
+  <p>Kumpulan dari 8 bit yang merepresentasikan satu karakter teks.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">34</span>
+  <h3>Character</h3>
+  <p>Simbol tunggal seperti huruf atau angka yang setara dengan 1 Byte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">35</span>
+  <h3>Kilo Byte</h3>
+  <p>Satuan ukuran data sebesar 1.024 Byte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">36</span>
+  <h3>Kilo Byte</h3>
+  <p>Satuan ukuran data sebesar 1.024 Byte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">37</span>
+  <h3>Kilo Bit</h3>
+  <p>Satuan kecepatan atau ukuran data sebesar 1.024 bit (Kb).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">38</span>
+  <h3>Bit</h3>
+  <p>Unit data terkecil dalam komputer yang bernilai 0 atau 1.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">39</span>
+  <h3>256 Byte</h3>
+  <p>Ukuran blok memori atau buffer data tertentu sebesar 256 byte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">40</span>
+  <h3>512 Byte</h3>
+  <p>Ukuran standar sektor data tradisional pada media penyimpanan (seperti harddisk lama).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">41</span>
+  <h3>1024 Byte</h3>
+  <p>Jumlah byte yang setara dengan 1 Kilobyte.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">42</span>
+  <h3>.mp3</h3>
+  <p>Format file kompresi audio digital.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">43</span>
+  <h3>.docx</h3>
+  <p>Format file dokumen teks Microsoft Word versi modern.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">44</span>
+  <h3>.xls</h3>
+  <p>Format file lembar kerja Microsoft Excel versi lama.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">45</span>
+  <h3>.psd</h3>
+  <p>Format file gambar asli dari aplikasi Adobe Photoshop.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">46</span>
+  <h3>www.http://yahoo.com</h3>
+  <p>Penulisan URL yang salah atau tidak valid karena penggabungan protokol dan struktur domain yang keliru.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">47</span>
+  <h3>http://mail~yahoo.com</h3>
+  <p>Penulisan URL tidak valid karena penggunaan karakter tilde (~) pada nama domain.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">48</span>
+  <h3>www.mail.yahoo.com</h3>
+  <p>Format URL sub-domain yang valid untuk mengakses layanan email Yahoo.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">49</span>
+  <h3>http://id.yahoo.com</h3>
+  <p>Format URL valid untuk mengakses situs Yahoo versi regional Indonesia.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">50</span>
+  <h3>Scanner</h3>
+  <p>Perangkat keras masukan untuk memindai dokumen fisik menjadi data digital.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">51</span>
+  <h3>Monitor</h3>
+  <p>Perangkat keluaran untuk menampilkan informasi visual dari komputer.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">52</span>
+  <h3>Barcode reader</h3>
+  <p>Perangkat pemindai optik untuk membaca barcode pada produk.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">53</span>
+  <h3>Touch Screen</h3>
+  <p>Layar sentuh yang berfungsi sebagai perangkat input sekaligus output.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">54</span>
+  <h3>Data Projector</h3>
+  <p>Perangkat keluaran untuk memproyeksikan tampilan layar ke bidang yang lebih besar.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">55</span>
+  <h3>Printer</h3>
+  <p>Perangkat output untuk mencetak dokumen ke media kertas.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">56</span>
+  <h3>Speaker</h3>
+  <p>Perangkat output untuk menghasilkan suara atau audio.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">57</span>
+  <h3>Bar Code reader</h3>
+  <p>Perangkat pemindai optik untuk membaca barcode pada produk.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">62</span>
+  <h3>ccTLD & gTLD dalam dunia internet</h3>
+  <p>Domain tingkat atas internet: ccTLD diatur berdasarkan kode negara (misal .id, .sg), sedangkan gTLD untuk kategori generik/umum (misal .com, .org).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">63</span>
+  <h3>Control Unit (CU)</h3>
+  <p>Bagian dari CPU yang mengatur alur instruksi dan koordinasi komponen komputer.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">64</span>
+  <h3>Buffer dalam CPU</h3>
+  <p>Area penyimpanan memori sementara di dalam CPU untuk memperlancar transfer data.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">65</span>
+  <h3>Arithmatic and Logic Unit (ALU)</h3>
+  <p>Bagian CPU yang menangani perhitungan matematika dan logika.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">66</span>
+  <h3>Register</h3>
+  <p>Memori internal CPU berukuran sangat kecil dan berkecepatan tinggi untuk eksekusi data.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">67</span>
+  <h3>Oracle</h3>
+  <p>Sistem manajemen basis data relasional (RDBMS) skala perusahaan besar.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">68</span>
+  <h3>MYSQL</h3>
+  <p>Sistem manajemen basis data relasional (RDBMS) open-source yang populer untuk web.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">69</span>
+  <h3>JAVA</h3>
+  <p>Bahasa pemrograman berorientasi objek yang bersifat platform-independent.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">70</span>
+  <h3>UNIX</h3>
+  <p>Sistem operasi multi-user dan multitasking yang menjadi landasan sistem modern.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">71</span>
+  <h3>Perl</h3>
+  <p>Bahasa pemrograman tingkat tinggi yang awalnya populer untuk pemrosesan teks dan web lama.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">72</span>
+  <h3>MS-Office 2000</h3>
+  <p>Paket aplikasi perkantoran Microsoft versi rilis tahun 1999/2000.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">73</span>
+  <h3>Xenix</h3>
+  <p>Varian sistem operasi UNIX yang dikembangkan oleh Microsoft untuk komputer mikro masa lalu.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">74</span>
+  <h3>PHP</h3>
+  <p>Bahasa pemrograman skrip sisi server untuk pengembangan web dinamis.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">75</span>
+  <h3>http://</h3>
+  <p>Protokol standar web (Hypertext Transfer Protocol) untuk transfer data.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">76</span>
+  <h3>www</h3>
+  <p>World Wide Web, jaringan server web yang saling terhubung di internet.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">77</span>
+  <h3>co.id</h3>
+  <p>Domain tingkat kedua resmi di Indonesia untuk badan usaha komersial.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">78</span>
+  <h3>.tv</h3>
+  <p>Ekstensi domain ccTLD Tuvalu yang sering dipakai untuk media televisi/video.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">79</span>
+  <h3>.idn</h3>
+  <p>Usulan atau variasi ekstensi domain untuk identitas Indonesia.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">80</span>
+  <h3>.co</h3>
+  <p>Ekstensi domain ccTLD Kolombia yang populer digunakan oleh perusahaan rintisan/startup.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">81</span>
+  <h3>.to</h3>
+  <p>Ekstensi domain ccTLD milik negara Tonga.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">82</span>
+  <h3>www.news.tv</h3>
+  <p>Contoh alamat web menggunakan ekstensi domain .tv.</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">83</span>
+  <h3>www.news.com.sg</h3>
+  <p>Contoh alamat web komersial yang terdaftar di wilayah negara Singapura (.sg).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">84</span>
+  <h3>www.news.com.my</h3>
+  <p>Contoh alamat web komersial yang terdaftar di wilayah negara Malaysia (.my).</p>
+</article>
+
+<article class="topic">
+  <span class="topic-number">85</span>
+  <h3>www.news.biz</h3>
+  <p>Contoh alamat web dengan ekstensi domain .biz untuk keperluan bisnis.</p>
+</article>
+
+
+
+
+
+</main>
+
+<a class="back-link" href="index.html#tugas">&larr; Kembali ke daftar tugas</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MyWebsite. Dibuat dengan HTML.</p>
+    </footer>
+
+</body>
+
+</html>
